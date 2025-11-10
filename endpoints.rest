@@ -1,0 +1,18 @@
+
+
+
+### Variables
+@url = http://localhost:3000/api/v1
+@type = water
+
+
+### Random Pokemon
+GET {{url}}/random-pokemon
+
+
+### Specific Pokemon
+GET {{url}}/pokemon/5
+
+
+### Random with type
+GET {{url}}/random-pokemon/{{type}}
